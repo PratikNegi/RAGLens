@@ -15,9 +15,10 @@ for audio in audios :
     print(number, " ", title)
 
     chunks = []
-    chunks.append(result["text"])
+    # chunks.append(result["text"])
     for segment in result["segments"]:
         chunks.append({"start": segment["start"], "end": segment["end"], "text": segment["text"]})
+    new_chunks = {"text": result["text"], "chunks": chunks}
     
     with open(f"jsons/{number}-{title}.json", "w") as f:
-        json.dump(chunks, f)
+        json.dump(new_chunks, f)

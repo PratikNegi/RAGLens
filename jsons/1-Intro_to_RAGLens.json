@@ -1,38 +1,40 @@
-[
-    " Hello everyone, my name is Prateek and I am building a project named as Raglands. So basically this is a drag based project where we feed input audio to the model and user can ask queries related to the audio provided like questioning what topic is taught or give me a summary of this particular topic or where this particular topic is being taught. So like this user can ask the queries and the model will give the answers with the help of LLM in this Raglands. So this is a demo audio because I cannot publish the original audio due to the copyright issue where I learn. So this is my demo video and we will use all the demo videos.",
-    {
-        "start": 0.0,
-        "end": 9.120000000000001,
-        "text": " Hello everyone, my name is Prateek and I am building a project named as Raglands."
-    },
-    {
-        "start": 9.120000000000001,
-        "end": 21.0,
-        "text": " So basically this is a drag based project where we feed input audio to the model and"
-    },
-    {
-        "start": 21.0,
-        "end": 30.92,
-        "text": " user can ask queries related to the audio provided like questioning what topic is taught"
-    },
-    {
-        "start": 30.92,
-        "end": 40.68,
-        "text": " or give me a summary of this particular topic or where this particular topic is being taught."
-    },
-    {
-        "start": 40.68,
-        "end": 49.32,
-        "text": " So like this user can ask the queries and the model will give the answers with the help"
-    },
-    {
-        "start": 49.32,
-        "end": 65.96000000000001,
-        "text": " of LLM in this Raglands. So this is a demo audio because I cannot publish the original audio due"
-    },
-    {
-        "start": 65.96000000000001,
-        "end": 73.4,
-        "text": " to the copyright issue where I learn. So this is my demo video and we will use all the demo videos."
-    }
-]
+{
+    "text": " Hello everyone, my name is Prateek and I am building a project named as Raglands. So basically this is a drag based project where we feed input audio to the model and user can ask queries related to the audio provided like questioning what topic is taught or give me a summary of this particular topic or where this particular topic is being taught. So like this user can ask the queries and the model will give the answers with the help of LLM in this Raglands. So this is a demo audio because I cannot publish the original audio due to the copyright issue where I learn. So this is my demo video and we will use all the demo videos.",
+    "chunks": [
+        {
+            "start": 0.0,
+            "end": 9.120000000000001,
+            "text": " Hello everyone, my name is Prateek and I am building a project named as Raglands."
+        },
+        {
+            "start": 9.120000000000001,
+            "end": 21.0,
+            "text": " So basically this is a drag based project where we feed input audio to the model and"
+        },
+        {
+            "start": 21.0,
+            "end": 30.92,
+            "text": " user can ask queries related to the audio provided like questioning what topic is taught"
+        },
+        {
+            "start": 30.92,
+            "end": 40.68,
+            "text": " or give me a summary of this particular topic or where this particular topic is being taught."
+        },
+        {
+            "start": 40.68,
+            "end": 49.32,
+            "text": " So like this user can ask the queries and the model will give the answers with the help"
+        },
+        {
+            "start": 49.32,
+            "end": 65.96000000000001,
+            "text": " of LLM in this Raglands. So this is a demo audio because I cannot publish the original audio due"
+        },
+        {
+            "start": 65.96000000000001,
+            "end": 73.4,
+            "text": " to the copyright issue where I learn. So this is my demo video and we will use all the demo videos."
+        }
+    ]
+}
