@@ -13,12 +13,12 @@ def get_embedding(text_list):
     embedding = r.json()["embeddings"] 
     return embedding
 
-jsons = os.listdir("jsons")
+jsons = os.listdir("new_json")
 embed = []
 
 chunk_id = 0
 for json_file in jsons:
-    with open(f"jsons/{json_file}") as f:
+    with open(f"new_json/{json_file}") as f:
         text = json.load(f)
     embedding  = get_embedding([c['text'] for c in text['chunks']])
     for i, chunk in enumerate(text['chunks']):

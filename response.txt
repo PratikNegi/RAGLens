@@ -1,5 +1,7 @@
-You're asking about the introductory part of this course, specifically about RAGLens. From what I understand, in Video 1, which starts at around 21 seconds and ends at 30.92 seconds, the instructor introduces the concept of RAGLens, explaining that it's a tool for providing answers to user queries related to audio content.
+So, to explain the pipeline of this project, let's break it down step by step.
 
-Later, from 40.68 seconds onwards, the instructor elaborates on how this works, stating that users can ask questions about what topic is being taught, and the model will respond with insights based on semantic searching of vectors.
+Firstly, when we feed input audio into the model, it gets converted into text. This text then gets further broken down into smaller chunks. These chunks are then converted into vector embeddings, which allow us to search for specific topics or keywords within them.
 
-So, if you're interested in learning more about RAGLens and its applications, I'd recommend checking out Video 1.
+Now, in this project, we have a demo video that explains how Raglens works. If you want to learn more about the pipeline of this project, I'd recommend watching the second video (Intro_to_RAGLens). At around 0:26 seconds into it, they explain how the input audio gets converted into text and then broken down into chunks.
+
+Also, at around 0:30 seconds into that same video, they talk about how the model uses semantic search to find insights and answers related to your queries. They even provide a demo of this feature in action, so you can see it for yourself.
