@@ -1,0 +1,5 @@
+You're asking about the introductory part of this course, specifically about RAGLens. From what I understand, in Video 1, which starts at around 21 seconds and ends at 30.92 seconds, the instructor introduces the concept of RAGLens, explaining that it's a tool for providing answers to user queries related to audio content.
+
+Later, from 40.68 seconds onwards, the instructor elaborates on how this works, stating that users can ask questions about what topic is being taught, and the model will respond with insights based on semantic searching of vectors.
+
+So, if you're interested in learning more about RAGLens and its applications, I'd recommend checking out Video 1.

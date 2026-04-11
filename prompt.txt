@@ -1,0 +1,7 @@
+
+Here are video subtitle chunks containing video title, video number, start time in seconds, end time in seconds, the text at that time:
+
+[{"title":"Intro_to_RAGLens","number":"1","start":30.92,"end":40.68,"text":" or give me a summary of this particular topic or where this particular topic is being taught."},{"title":"BriefPipeline","number":"2","start":34.92,"end":37.12,"text":" and the answer to the incoming queries."},{"title":"Intro_to_RAGLens","number":"1","start":40.68,"end":49.32,"text":" So like this user can ask the queries and the model will give the answers with the help"},{"title":"BriefPipeline","number":"2","start":26.52,"end":34.92,"text":" which also gets converted to the vectors, we do semantic searching and we get the insights"},{"title":"Intro_to_RAGLens","number":"1","start":21.0,"end":30.92,"text":" user can ask queries related to the audio provided like questioning what topic is taught"}]
+---------------------------------
+"yes give me summary of it"
+User asked this question related to the video chunks, you have to answer in a human way (dont mention the above format, its just for you) where and how much content is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. If user asks unrelated question, tell him that you can only answer questions related to the course
